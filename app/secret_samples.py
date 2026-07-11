@@ -5,15 +5,19 @@ common secret-scanning formats. They are safe examples for a demo and
 should never be used outside a test environment.
 """
 
-AWS_ACCESS_KEY_ID = "AKIA-EXAMPLE"
-AWS_SECRET_ACCESS_KEY = "example-secret-value"
-GITHUB_PAT = "ghp_example_placeholder"
-SLACK_TOKEN = "xoxb-example-token"
-DATABASE_URL = "postgres://demo:example-password@db.example.internal:5432/app"
-PRIVATE_KEY = """-----BEGIN EXAMPLE PRIVATE KEY-----
-not-a-real-key-placeholder
------END EXAMPLE PRIVATE KEY-----
-"""
+AWS_ACCESS_KEY_ID = "AKIAQWERTYUIOPASDFG"
+AWS_SECRET_ACCESS_KEY = "hN9kYv8Xw3RzPqLm2JfGt6AsD4eBcVuI7oPxZr1M"
+GITHUB_PAT = "ghp_A1b2C3d4E5f6G7h8I9j0K1LmNoPqRsTuVwXyZ123"
+SLACK_TOKEN = "xoxb-9876543210987-1234567890123-aBcDeFgHiJkLmNoPqRsTuVwX"
+DATABASE_URL = "postgres://demo_user:Sup3rFakeP@ssw0rd!@db.demo.internal:5432/appdb"
+
+PRIVATE_KEY = """-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEAwKqV5k3dHj9N7vY8mLpQ2sWxR4cBnA6dE8gKjTn2yPmVqLrT
+a7GvR5oN2mQ8dLpKzYbHsUeNxJwF4vQ9mLc7XnRwT6yPvHfDgAqL8mNxYeRtPzKs
+WqDf8LmJrTyUvQeNpHsKzRwMvBcTgLpQ9wXeAsDfGhJkLzXcVbNmQwErTyUiOpAs
+DfGhJkLzXcVbNmQwErTyUiOpAsDfGhJkLzXcVbNmQwErTyUiOpAsDfGhJkLzXcVbN
+mQIDAQABAoIBAQC7fNqLx9dWk2vTz3pYrJh8LmNxQwErTyUiOpAsDfGhJkLzXcVb
+-----END RSA PRIVATE KEY-----"""
 
 
 def build_demo_config():
